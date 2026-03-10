@@ -1,0 +1,13 @@
+rtl/top.sv
+rtl/memory.sv
+rtl/Data_Path/data_path.sv
+rtl/Data_Path/alu.sv
+rtl/Data_Path/generic_mux.sv
+rtl/Data_Path/left_shifter_by_2.sv
+rtl/Data_Path/NA_register.sv
+rtl/Data_Path/register_file.sv
+rtl/Data_Path/sign_extender.sv
+rtl/Control_Unit/ALU_Decoder.sv
+rtl/Control_Unit/control_unit.sv
+rtl/Control_Unit/main_controller.sv
+tb/top_tb.sv
